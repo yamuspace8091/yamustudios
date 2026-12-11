@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Nama Kamu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="contact-container">
+    <h1 class="page-title">CONTACT</h1>
+
+    <!-- Panduan Pesan untuk Klien -->
+    <section class="info-section">
+      <p>
+        Mohon sertakan detail berikut saat mengajukan pemesanan agar proses berjalan lancar:<br>
+        <strong>【Tujuan Penggunaan / Detail Karya / Tenggat Waktu (Deadline) / Anggaran (Budget)】</strong>
+      </p>
+
+      <p class="list-heading">Saya tidak menerima permintaan berikut:</p>
+      <ul class="rules-list">
+        <li>Karya yang tidak boleh dicantumkan kredit (NDA/Ghostwork)</li>
+        <li>Segala hal terkait AI, AI training, atau NFT</li>
+        <li>Desain atau model Vtuber</li>
+        <li>Konten NSFW / kekerasan ekstrem</li>
+      </ul>
+
+      <p class="note-text">※ Mohon maaf jika tidak semua pesan dapat dibalas satu per satu. Terima kasih atas pengertiannya.</p>
+    </section>
+
+    <!-- Jadwal Ketersediaan Slot -->
+    <section class="schedule-section">
+      <h2>Current Schedule / Jadwal Slot</h2>
+      <ul class="schedule-list">
+        <li>Awal 2027 : <strong>✖ (Penuh)</strong></li>
+        <li>Pertengahan 2027~ : <strong>△ (Terbatas)</strong></li>
+      </ul>
+    </section>
+
+    <!-- Formulir Kontak -->
+    <!-- Catatan: Ganti 'emailkamu@gmail.com' dengan alamat email aslimu -->
+    <form class="contact-form" action="mailto:emailkamu@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="Nama" placeholder="Nama / Nama Klien" required>
+      <input type="email" name="Email" placeholder="Alamat Email" required>
+      <input type="text" name="Subjek" placeholder="Subjek (Contoh: Commission Ilustrasi)" required>
+      <textarea name="Pesan" rows="5" placeholder="Jelaskan detail karya, tenggat waktu, dan anggaran..." required></textarea>
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+
+    <!-- Navigasi Kembali ke Halaman Utama -->
+    <div class="back-top">
+      <a href="index.html">TOP</a>
+    </div>
+  </main>
+
+</body>
+</html>
